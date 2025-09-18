@@ -1,0 +1,43 @@
+{
+  "name": "@infisical/mcp",
+  "version": "0.0.0",
+  "main": "dist/index.js",
+  "bin": "dist/index.js",
+  "files": [
+    "dist",
+    "package.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/infisical/infisical-mcp-server"
+  },
+  "author": "Infisical Inc, <daniel@infisical.com>",
+  "keywords": [
+    "infisical",
+    "open-source",
+    "sdk",
+    "typescript",
+    "mcp",
+    "mcp-server",
+    "secrets-management",
+    "secrets",
+    "secrets-manager"
+  ],
+  "description": "Official Infisical MCP Server",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "tsup src/index.ts --out-dir dist --format cjs --tsconfig tsconfig.json --no-splitting",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@infisical/sdk": "4.0.1",
+    "@modelcontextprotocol/sdk": "^1.9.0",
+    "axios": "^1.9.0",
+    "typescript": "^5.8.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.6",
+    "tsup": "^8.4.0"
+  }
+}
